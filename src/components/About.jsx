@@ -163,12 +163,12 @@ const Hero = () => {
       {/* 2. Main Content Layer */}
       <div
         ref={contentRef}
-        className="relative z-20 w-full px-6 md:px-12 lg:px-16 h-full flex flex-col justify-between pt-28 pb-10 my-auto"
+        className="relative z-20 w-full px-4 sm:px-6 md:px-12 lg:px-16 h-full flex flex-col justify-between pt-24 sm:pt-28 pb-10 my-auto"
       >
         {/* Top Netflix Cinematic Badge & Live Status Row */}
         <div className="hero-anim-item flex flex-wrap items-center justify-between gap-4 w-full mb-6">
           <div className="flex items-center gap-3 text-xs font-mono text-white/70 tracking-wider">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-green-950/60 border border-green-500/40 text-green-400 rounded-full font-bold shadow-[0_0_15px_rgba(34,197,94,0.2)]">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-green-950/60 border border-green-500/40 text-green-400 rounded-full font-bold shadow-[0_0_15px_rgba(34,197,94,0.2)] text-[11px] sm:text-xs">
               <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span>
               AVAILABLE FOR HIRE
             </span>
@@ -186,15 +186,15 @@ const Hero = () => {
               </span>
             </div>
 
-            <div className="hero-anim-item space-y-1">
-              <h1 className="text-5xl md:text-7xl font-black tracking-tighter text-white leading-[0.95] drop-shadow-[0_15px_30px_rgba(0,0,0,0.9)]">
+            <div className="hero-anim-item space-y-1 w-full">
+              <h1 className="text-4xl sm:text-5xl md:text-7xl font-black tracking-tighter text-white leading-[0.95] drop-shadow-[0_15px_30px_rgba(0,0,0,0.9)]">
                 Naveenkumar R
               </h1>
               <div className="h-10 sm:h-12 flex items-center">
-                <span className="text-xl sm:text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-rose-500 to-red-600 drop-shadow-[0_0_25px_rgba(220,38,38,0.5)]">
+                <span className="text-lg sm:text-2xl md:text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-rose-500 to-red-600 drop-shadow-[0_0_25px_rgba(220,38,38,0.5)]">
                   {currentText}
                 </span>
-                <span className="inline-block w-[3px] h-6 sm:h-8 bg-red-500 ml-1.5 animate-pulse rounded-full shadow-[0_0_12px_#ef4444]"></span>
+                <span className="inline-block w-[3px] h-5 sm:h-8 bg-red-500 ml-1.5 animate-pulse rounded-full shadow-[0_0_12px_#ef4444]"></span>
               </div>
             </div>
 
@@ -239,13 +239,13 @@ const Hero = () => {
             </div>
             {/* Quick Tech Pill Tags */}
             <div className="hero-anim-item flex flex-wrap items-center gap-2 text-xs font-mono">
-              <span className="px-2.5 py-1 bg-red-500/10 border border-red-500/30 rounded text-red-400 font-semibold">
+              <span className="px-2.5 py-1 bg-red-500/10 border border-red-500/30 rounded text-red-400 font-semibold text-[11px] sm:text-xs">
                 React & Angular
               </span>
-              <span className="px-2.5 py-1 bg-red-500/10 border border-red-500/30 rounded text-red-400 font-semibold">
+              <span className="px-2.5 py-1 bg-red-500/10 border border-red-500/30 rounded text-red-400 font-semibold text-[11px] sm:text-xs">
                 Java & Spring Boot
               </span>
-              <span className="px-2.5 py-1 bg-red-500/10 border border-red-500/30 rounded text-red-400 font-semibold">
+              <span className="px-2.5 py-1 bg-red-500/10 border border-red-500/30 rounded text-red-400 font-semibold text-[11px] sm:text-xs">
                 Oracle SQL & MySQL
               </span>
             </div>
@@ -256,10 +256,10 @@ const Hero = () => {
             </p>
 
             {/* Action Buttons: Netflix Play & Info Styling */}
-            <div className="hero-anim-item flex flex-wrap items-center gap-4 pt-2">
+            <div className="hero-anim-item flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4 pt-2 w-full sm:w-auto">
               <a
                 href="#projects"
-                className="px-8 py-3.5 bg-white text-black font-extrabold text-xs uppercase tracking-widest rounded hover:bg-red-600 hover:text-white transition-all duration-300 shadow-[0_10px_35px_rgba(255,255,255,0.25)] flex items-center gap-2.5 hover:scale-105 active:scale-95 group"
+                className="px-6 sm:px-8 py-3.5 bg-white text-black font-extrabold text-xs uppercase tracking-widest rounded hover:bg-red-600 hover:text-white transition-all duration-300 shadow-[0_10px_35px_rgba(255,255,255,0.25)] flex items-center justify-center gap-2.5 hover:scale-105 active:scale-95 group"
               >
                 <svg className="w-4 h-4 fill-current group-hover:scale-110 transition-transform" viewBox="0 0 24 24">
                   <path d="M8 5v14l11-7z" />
@@ -270,7 +270,7 @@ const Hero = () => {
                 href="https://drive.google.com/file/d/1O1Zx_zJOVfq_p60hUzZI5R9Lv_eAhiQc/view?usp=drive_link"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-8 py-3.5 bg-neutral-900/80 text-white border border-white/20 font-bold text-xs uppercase tracking-widest rounded hover:bg-neutral-800 hover:border-red-500/50 transition-all duration-300 shadow-xl backdrop-blur-md flex items-center gap-2.5 hover:scale-105 active:scale-95 cursor-pointer group/btn"
+                className="px-6 sm:px-8 py-3.5 bg-neutral-900/80 text-white border border-white/20 font-bold text-xs uppercase tracking-widest rounded hover:bg-neutral-800 hover:border-red-500/50 transition-all duration-300 shadow-xl backdrop-blur-md flex items-center justify-center gap-2.5 hover:scale-105 active:scale-95 cursor-pointer group/btn"
               >
                 <svg className="w-4 h-4 fill-none stroke-current stroke-2 group-hover/btn:translate-y-0.5 transition-transform" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
@@ -290,42 +290,48 @@ const Hero = () => {
               <div className="absolute -inset-3 bg-gradient-to-r from-red-600/70 via-rose-600/40 to-purple-600/20 rounded-3xl blur-3xl opacity-90 group-hover:opacity-100 animate-pulse duration-1000"></div>
 
               {/* Poster Card */}
-              <div className="relative w-[280px] md:w-[320px] p-3.5 bg-[#141414]/95 backdrop-blur-2xl rounded-2xl border border-red-600/40 shadow-[0_40px_80px_rgba(0,0,0,0.95)] overflow-hidden">
-                {/* Dynamic Specular Glare Layer */}
+              <div className="relative w-[240px] sm:w-[280px] md:w-[320px] p-3 sm:p-3.5 bg-gradient-to-b from-[#1c1c1c] via-[#141414] to-[#0d0d0d] backdrop-blur-2xl rounded-2xl border border-red-600/40 shadow-[0_40px_80px_rgba(0,0,0,0.95)] overflow-hidden">
+                {/* Subtle Dynamic Glare Layer */}
                 <div
                   ref={glareRef}
-                  className="absolute inset-[-50%] w-[200%] h-[200%] bg-gradient-to-tr from-transparent via-white/10 to-transparent pointer-events-none transform-gpu z-40"
+                  className="absolute inset-[-50%] w-[200%] h-[200%] bg-gradient-to-tr from-transparent via-white/5 to-transparent pointer-events-none transform-gpu z-40"
                 ></div>
 
-                <img
-                  src={pictureImg}
-                  alt="Developer Portrait"
-                  className="w-full h-[330px] md:h-[390px] object-cover rounded-xl filter contrast-125 brightness-105 group-hover:scale-[1.03] transition-transform duration-500"
-                />
+                {/* Inner Image Frame */}
+                <div className="relative w-full h-[300px] sm:h-[340px] md:h-[400px] rounded-xl overflow-hidden bg-gradient-to-b from-neutral-900/90 via-[#181818] to-black flex items-center justify-center">
+                  <img
+                    src={pictureImg}
+                    alt="Naveenkumar Portrait"
+                    className="w-full h-full object-contain sm:object-cover object-top filter drop-shadow-[0_10px_25px_rgba(0,0,0,0.8)] group-hover:scale-[1.03] transition-transform duration-500 will-change-transform"
+                    loading="eager"
+                  />
+                  {/* Subtle Bottom Vignette */}
+                  <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/80 to-transparent pointer-events-none"></div>
+                </div>
               </div>
             </div>
           </div>
 
           {/* Right Column: Bento Specs & Accolades Showcase */}
-          <div className="hero-anim-item lg:col-span-3 flex flex-col items-start lg:items-end space-y-4 text-left lg:text-right">
+          <div className="hero-anim-item lg:col-span-3 flex flex-col items-start lg:items-end space-y-4 text-left lg:text-right w-full">
 
             {/* Quick Metrics Bento */}
-            <div className="w-full max-w-xs grid grid-cols-2 gap-3">
-              <div className="p-3.5 bg-[#0e0e0e]/90 backdrop-blur-2xl border border-white/10 rounded-xl text-center">
-                <div className="text-xl font-black text-red-500 tracking-tight">3+</div>
-                <div className="text-[10px] font-mono uppercase tracking-widest text-white/50">Projects Built</div>
+            <div className="w-full max-w-sm lg:max-w-xs grid grid-cols-2 gap-3">
+              <div className="p-3 sm:p-3.5 bg-[#0e0e0e]/90 backdrop-blur-2xl border border-white/10 rounded-xl text-center">
+                <div className="text-lg sm:text-xl font-black text-red-500 tracking-tight">3+</div>
+                <div className="text-[9px] sm:text-[10px] font-mono uppercase tracking-widest text-white/50">Projects Built</div>
               </div>
-              <div className="p-3.5 bg-[#0e0e0e]/90 backdrop-blur-2xl border border-white/10 rounded-xl text-center">
-                <div className="text-xl font-black text-red-500 tracking-tight">50+</div>
-                <div className="text-[10px] font-mono uppercase tracking-widest text-white/50">LeetCode Problems Solved</div>
+              <div className="p-3 sm:p-3.5 bg-[#0e0e0e]/90 backdrop-blur-2xl border border-white/10 rounded-xl text-center">
+                <div className="text-lg sm:text-xl font-black text-red-500 tracking-tight">50+</div>
+                <div className="text-[9px] sm:text-[10px] font-mono uppercase tracking-widest text-white/50">LeetCode Problems Solved</div>
               </div>
-              <div className="p-3.5 bg-[#0e0e0e]/90 backdrop-blur-2xl border border-white/10 rounded-xl text-center">
-                <div className="text-xl font-black text-red-500 tracking-tight">5+</div>
-                <div className="text-[10px] font-mono uppercase tracking-widest text-white/50">Tech Mastered</div>
+              <div className="p-3 sm:p-3.5 bg-[#0e0e0e]/90 backdrop-blur-2xl border border-white/10 rounded-xl text-center">
+                <div className="text-lg sm:text-xl font-black text-red-500 tracking-tight">5+</div>
+                <div className="text-[9px] sm:text-[10px] font-mono uppercase tracking-widest text-white/50">Tech Mastered</div>
               </div>
-              <div className="p-3.5 bg-[#0e0e0e]/90 backdrop-blur-2xl border border-white/10 rounded-xl text-center">
-                <div className="text-xl font-black text-red-500 tracking-tight">100+</div>
-                <div className="text-[10px] font-mono uppercase tracking-widest text-white/50">Coding Hours</div>
+              <div className="p-3 sm:p-3.5 bg-[#0e0e0e]/90 backdrop-blur-2xl border border-white/10 rounded-xl text-center">
+                <div className="text-lg sm:text-xl font-black text-red-500 tracking-tight">100+</div>
+                <div className="text-[9px] sm:text-[10px] font-mono uppercase tracking-widest text-white/50">Coding Hours</div>
               </div>
             </div>
           </div>

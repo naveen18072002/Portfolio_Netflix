@@ -83,13 +83,13 @@ const Education = () => {
     <section
       id="education"
       ref={sectionRef}
-      className="relative w-full min-h-screen bg-[#050505] text-white py-28 px-6 md:px-12 lg:px-16 flex flex-col justify-center select-none overflow-hidden"
+      className="relative w-full min-h-screen bg-[#050505] text-white py-20 md:py-28 px-4 sm:px-6 md:px-12 lg:px-16 flex flex-col justify-center select-none overflow-hidden"
     >
       {/* Background Ambient Radial Lights */}
       <div className="absolute top-1/3 -left-20 w-[550px] h-[550px] bg-red-600/10 rounded-full blur-[160px] pointer-events-none"></div>
       <div className="absolute bottom-10 -right-20 w-[550px] h-[550px] bg-red-900/15 rounded-full blur-[160px] pointer-events-none"></div>
 
-      <div className="relative z-10 w-full space-y-12">
+      <div className="relative z-10 w-full space-y-10 md:space-y-12">
         {/* Section Header with Netflix Metadata & Large Headline */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-white/10 pb-8">
           <div className="flex flex-col items-start space-y-4">
@@ -98,7 +98,7 @@ const Education = () => {
               <span className="text-red-500 font-bold">EDUCATION</span>
             </div>
 
-            <h2 className="text-4xl sm:text-5xl md:text-7xl font-black tracking-tighter text-white leading-[0.95] uppercase">
+            <h2 className="text-3xl sm:text-5xl md:text-7xl font-black tracking-tighter text-white leading-[0.95] uppercase">
               ACADEMIC <br className="hidden sm:inline" />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-rose-500 to-red-700 drop-shadow-[0_0_35px_rgba(229,9,20,0.5)]">
                 QUALIFICATIONS
@@ -113,7 +113,7 @@ const Education = () => {
             <div
               key={idx}
               ref={addToRefs}
-              className="p-8 bg-[#0e0e0e]/95 backdrop-blur-2xl border border-white/10 rounded-3xl shadow-2xl flex flex-col justify-between relative group hover:border-red-600/60 transition-all duration-500 overflow-hidden"
+              className="p-6 sm:p-8 bg-[#0e0e0e]/95 backdrop-blur-2xl border border-white/10 rounded-3xl shadow-2xl flex flex-col justify-between relative group hover:border-red-600/60 transition-all duration-500 overflow-hidden"
             >
               {/* Interactive Mouse Hover Radial Glow */}
               <div

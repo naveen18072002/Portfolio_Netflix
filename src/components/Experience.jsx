@@ -106,13 +106,13 @@ const Experience = () => {
     <section
       id="experience"
       ref={containerRef}
-      className="relative w-full h-auto bg-[#050505] text-white py-20 md:py-28 px-6 md:px-12 lg:px-16 select-none overflow-hidden"
+      className="relative w-full h-auto bg-[#050505] text-white py-20 md:py-28 px-4 sm:px-6 md:px-12 lg:px-16 select-none overflow-hidden"
     >
       {/* Cinematic Red Ambient Glow Spots */}
       <div className="absolute top-1/4 -left-20 w-[600px] h-[600px] bg-red-600/10 rounded-full blur-[160px] pointer-events-none"></div>
       <div className="absolute bottom-10 -right-20 w-[600px] h-[600px] bg-red-900/15 rounded-full blur-[170px] pointer-events-none"></div>
 
-      <div className="relative z-10 w-full h-auto space-y-10">
+      <div className="relative z-10 w-full h-auto space-y-8 md:space-y-10">
         {/* Section Header with Netflix Metadata & Large Headline */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-white/10 pb-8">
           <div className="flex flex-col items-start space-y-4">
@@ -121,7 +121,7 @@ const Experience = () => {
               <span className="text-red-500 font-bold">EXPERIENCE</span>
             </div>
 
-            <h2 className="text-4xl sm:text-5xl md:text-7xl font-black tracking-tighter text-white leading-[0.95] uppercase">
+            <h2 className="text-3xl sm:text-5xl md:text-7xl font-black tracking-tighter text-white leading-[0.95] uppercase">
               MY <br className="hidden sm:inline" />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-rose-500 to-red-700 drop-shadow-[0_0_35px_rgba(229,9,20,0.5)]">
                 EXPERIENCE & INTERNSHIPS
@@ -136,10 +136,10 @@ const Experience = () => {
             <div
               key={index}
               ref={addToRefs}
-              className={`sticky w-full h-auto p-6 md:p-8 rounded-3xl bg-gradient-to-br ${item.gradient} backdrop-blur-2xl border border-white/10 shadow-[0_25px_60px_rgba(0,0,0,0.9)] flex flex-col justify-between transform-gpu transition-all overflow-hidden group hover:border-red-600/60`}
+              className={`sticky w-full h-auto p-5 sm:p-6 md:p-8 rounded-3xl bg-gradient-to-br ${item.gradient} backdrop-blur-2xl border border-white/10 shadow-[0_25px_60px_rgba(0,0,0,0.9)] flex flex-col justify-between transform-gpu transition-all overflow-hidden group hover:border-red-600/60`}
               style={{
                 zIndex: index + 1,
-                top: `${90 + index * 16}px`,
+                top: `${75 + index * 14}px`,
               }}
             >
               {/* Dynamic Mouse Spotlight Highlight */}
@@ -155,7 +155,7 @@ const Experience = () => {
               <div className="absolute top-0 left-1/2 -translate-x-1/2 w-36 h-[2px] bg-gradient-to-r from-transparent via-red-600 to-transparent z-10"></div>
 
               {/* Watermark Number */}
-              <div className="absolute top-4 right-8 text-white/5 font-mono text-8xl md:text-9xl font-black pointer-events-none select-none z-0">
+              <div className="absolute top-4 right-4 sm:right-8 text-white/5 font-mono text-7xl sm:text-8xl md:text-9xl font-black pointer-events-none select-none z-0">
                 {item.number}
               </div>
 

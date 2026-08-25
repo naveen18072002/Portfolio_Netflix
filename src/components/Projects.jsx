@@ -83,7 +83,7 @@ const Projects = () => {
     <section
       id="projects"
       ref={sectionRef}
-      className="relative w-full min-h-screen bg-[#050505] text-white py-24 md:py-28 px-6 md:px-12 lg:px-16 flex flex-col justify-center select-none overflow-hidden"
+      className="relative w-full min-h-screen bg-[#050505] text-white py-20 md:py-28 px-4 sm:px-6 md:px-12 lg:px-16 flex flex-col justify-center select-none overflow-hidden"
     >
       {/* Background Ambient Glow */}
       <div className="absolute top-1/4 -right-20 w-[600px] h-[600px] bg-red-600/10 rounded-full blur-[170px] pointer-events-none"></div>
@@ -99,7 +99,7 @@ const Projects = () => {
         </h1>
       </div>
 
-      <div className="relative z-10 w-full space-y-10">
+      <div className="relative z-10 w-full space-y-8 md:space-y-10">
         {/* Section Header */}
         <div className="flex flex-col items-start space-y-3 border-b border-white/10 pb-8">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-black/80 backdrop-blur-2xl border border-red-600/40 text-xs font-mono uppercase tracking-widest text-white shadow-2xl">
@@ -107,7 +107,7 @@ const Projects = () => {
             <span className="text-red-500 font-bold">PROJECTS</span>
           </div>
 
-          <h2 className="text-4xl sm:text-5xl md:text-7xl font-black tracking-tighter text-white leading-[0.95] uppercase">
+          <h2 className="text-3xl sm:text-5xl md:text-7xl font-black tracking-tighter text-white leading-[0.95] uppercase">
             FEATURED <br className="hidden sm:inline" />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-rose-500 to-red-700 drop-shadow-[0_0_35px_rgba(229,9,20,0.5)]">
               PROJECTS.
@@ -121,7 +121,7 @@ const Projects = () => {
             <div
               key={idx}
               ref={addToRefs}
-              className="p-8 rounded-3xl bg-[#0e0e0e]/95 backdrop-blur-2xl border border-white/10 shadow-2xl flex flex-col justify-between h-full relative group hover:border-red-600/60 transition-all duration-500 overflow-hidden cursor-pointer"
+              className="p-6 sm:p-8 rounded-3xl bg-[#0e0e0e]/95 backdrop-blur-2xl border border-white/10 shadow-2xl flex flex-col justify-between h-full relative group hover:border-red-600/60 transition-all duration-500 overflow-hidden cursor-pointer"
             >
               {/* Cursor Radial Spotlight */}
               <div
@@ -138,7 +138,7 @@ const Projects = () => {
                   <div className="text-[11px] font-mono uppercase tracking-widest text-white/40">
                     {project.category}
                   </div>
-                  <h3 className="text-2xl font-black text-white group-hover:text-red-400 transition-colors leading-snug">
+                  <h3 className="text-2xl font-black text-red-500 group-hover:text-red-400 transition-colors leading-snug">
                     {project.title}
                   </h3>
                   <p className="text-xs md:text-sm text-white/70 font-light leading-relaxed">

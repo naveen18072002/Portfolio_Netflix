@@ -48,6 +48,9 @@ const CustomCursor = () => {
       if (spotlight) gsap.to(spotlight, { opacity: 0, duration: 0.3 });
     };
 
+    // Only activate cursor if the device has a fine pointer (desktop mouse)
+    if (window.matchMedia('(pointer: coarse)').matches) return;
+
     window.addEventListener("mousemove", handleMouseMove);
     document.addEventListener("mouseenter", handleMouseEnter);
     document.addEventListener("mouseleave", handleMouseLeave);
@@ -60,7 +63,7 @@ const CustomCursor = () => {
   }, []);
 
   return (
-    <>
+    <div className="hidden md:block">
       {/* Global Mouse Follower Spotlight Beam */}
       <div
         ref={spotlightRef}
@@ -81,7 +84,7 @@ const CustomCursor = () => {
         ref={ringRef}
         className="fixed top-0 left-0 z-[9999] pointer-events-none w-12 h-12 border border-red-600/60 rounded-full flex items-center justify-center backdrop-blur-[1px]"
       ></div>
-    </>
+    </div>
   );
 };
 

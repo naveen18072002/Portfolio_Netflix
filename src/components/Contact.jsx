@@ -47,8 +47,8 @@ const Contact = () => {
     setStatus('loading');
     setFeedbackMsg('');
 
-    // Web3Forms Access Key: Use env variable or paste your key here
-    const accessKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY || 'YOUR_ACCESS_KEY_HERE';
+    // Web3Forms Access Key
+    const accessKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY || '6aaf3111-f405-4e66-8517-555b6ce8f09e';
 
     try {
       const response = await fetch('https://api.web3forms.com/submit', {
@@ -95,7 +95,7 @@ const Contact = () => {
     <section
       ref={ref}
       id="contact"
-      className="relative w-full min-h-screen bg-[#050505] text-white py-24 md:py-28 px-6 md:px-12 lg:px-16 flex flex-col justify-center select-none overflow-hidden"
+      className="relative w-full min-h-screen bg-[#050505] text-white py-20 md:py-28 px-4 sm:px-6 md:px-12 lg:px-16 flex flex-col justify-center select-none overflow-hidden"
     >
       {/* Background Cinematic Red Ambient Glow */}
       <div className="absolute top-1/3 -left-20 w-[600px] h-[600px] bg-red-600/10 rounded-full blur-[170px] pointer-events-none z-0"></div>
@@ -114,7 +114,7 @@ const Contact = () => {
         </h1>
       </motion.div>
 
-      <div className="relative z-10 w-full space-y-10">
+      <div className="relative z-10 w-full space-y-8 md:space-y-10">
         {/* Section Header with Netflix Metadata */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-white/10 pb-8">
           <div className="flex flex-col items-start space-y-4">
@@ -124,7 +124,7 @@ const Contact = () => {
               
             </div>
 
-            <h2 className="text-4xl sm:text-5xl md:text-7xl font-black tracking-tighter text-white leading-[0.95] uppercase">
+            <h2 className="text-3xl sm:text-5xl md:text-7xl font-black tracking-tighter text-white leading-[0.95] uppercase">
               GET IN TOUCH <br className="hidden sm:inline" />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-rose-500 to-red-700 drop-shadow-[0_0_35px_rgba(229,9,20,0.5)]">
                 LET'S COLLABORATE
@@ -133,7 +133,7 @@ const Contact = () => {
           </div>
 
           <div className="flex flex-wrap items-center gap-3 text-xs font-mono text-white/60">
-            <span className="px-3 py-1 bg-green-950/60 border border-green-500/40 rounded text-green-400 font-bold flex items-center gap-1.5">
+            <span className="px-3 py-1 bg-green-950/60 border border-green-500/40 rounded text-green-400 font-bold flex items-center gap-1.5 text-[11px] sm:text-xs">
               <span className="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse"></span>
               AVAILABLE FOR HIRE
             </span>
@@ -141,21 +141,21 @@ const Contact = () => {
         </div>
 
         {/* Direct Channels & Coordinates Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 w-full">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6 w-full">
           {/* Email Card */}
           <a
-            href="mailto:naveenkumar.dev@gmail.com"
-            className="p-6 rounded-3xl bg-[#0e0e0e]/90 border border-white/10 hover:border-red-600/50 backdrop-blur-2xl transition-all duration-300 group flex items-center justify-between shadow-xl"
+            href="mailto:naveenkumarrnk6677@gmail.com"
+            className="p-5 sm:p-6 rounded-2xl sm:rounded-3xl bg-[#0e0e0e]/90 border border-white/10 hover:border-red-600/50 backdrop-blur-2xl transition-all duration-300 group flex items-center justify-between shadow-xl"
           >
             <div className="flex items-center gap-4">
-              <div className="w-12 h-12 rounded-2xl bg-red-600/10 border border-red-600/30 flex items-center justify-center text-red-500 group-hover:scale-110 group-hover:bg-red-600 group-hover:text-white transition-all shadow-[0_0_15px_rgba(229,9,20,0.3)]">
+              <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-red-600/10 border border-red-600/30 flex items-center justify-center text-red-500 group-hover:scale-110 group-hover:bg-red-600 group-hover:text-white transition-all shadow-[0_0_15px_rgba(229,9,20,0.3)] shrink-0">
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                 </svg>
               </div>
-              <div>
+              <div className="min-w-0">
                 <p className="text-[10px] font-mono text-white/40 uppercase tracking-widest">EMAIL</p>
-                <p className="text-sm font-mono font-bold text-white group-hover:text-red-400 transition-colors mt-0.5">
+                <p className="text-xs sm:text-sm font-mono font-bold text-white group-hover:text-red-400 transition-colors mt-0.5 truncate">
                   naveenkumarrnk6677@gmail.com
                 </p>
               </div>
@@ -164,18 +164,18 @@ const Contact = () => {
 
           {/* Phone Card */}
           <a
-            href="tel:+919345678901"
-            className="p-6 rounded-3xl bg-[#0e0e0e]/90 border border-white/10 hover:border-red-600/50 backdrop-blur-2xl transition-all duration-300 group flex items-center justify-between shadow-xl"
+            href="tel:+917397114035"
+            className="p-5 sm:p-6 rounded-2xl sm:rounded-3xl bg-[#0e0e0e]/90 border border-white/10 hover:border-red-600/50 backdrop-blur-2xl transition-all duration-300 group flex items-center justify-between shadow-xl"
           >
             <div className="flex items-center gap-4">
-              <div className="w-12 h-12 rounded-2xl bg-red-600/10 border border-red-600/30 flex items-center justify-center text-red-500 group-hover:scale-110 group-hover:bg-red-600 group-hover:text-white transition-all shadow-[0_0_15px_rgba(229,9,20,0.3)]">
+              <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-red-600/10 border border-red-600/30 flex items-center justify-center text-red-500 group-hover:scale-110 group-hover:bg-red-600 group-hover:text-white transition-all shadow-[0_0_15px_rgba(229,9,20,0.3)] shrink-0">
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                 </svg>
               </div>
-              <div>
+              <div className="min-w-0">
                 <p className="text-[10px] font-mono text-white/40 uppercase tracking-widest">PHONE / WHATSAPP</p>
-                <p className="text-sm font-mono font-bold text-white group-hover:text-red-400 transition-colors mt-0.5">
+                <p className="text-xs sm:text-sm font-mono font-bold text-white group-hover:text-red-400 transition-colors mt-0.5 truncate">
                   +91 7397114035
                 </p>
               </div>
@@ -183,17 +183,17 @@ const Contact = () => {
           </a>
 
           {/* Location Card */}
-          <div className="p-6 rounded-3xl bg-[#0e0e0e]/90 border border-white/10 hover:border-red-600/50 backdrop-blur-2xl transition-all duration-300 group flex items-center justify-between shadow-xl">
+          <div className="p-5 sm:p-6 rounded-2xl sm:rounded-3xl bg-[#0e0e0e]/90 border border-white/10 hover:border-red-600/50 backdrop-blur-2xl transition-all duration-300 group flex items-center justify-between shadow-xl">
             <div className="flex items-center gap-4">
-              <div className="w-12 h-12 rounded-2xl bg-red-600/10 border border-red-600/30 flex items-center justify-center text-red-500 group-hover:scale-110 group-hover:bg-red-600 group-hover:text-white transition-all shadow-[0_0_15px_rgba(229,9,20,0.3)]">
+              <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-red-600/10 border border-red-600/30 flex items-center justify-center text-red-500 group-hover:scale-110 group-hover:bg-red-600 group-hover:text-white transition-all shadow-[0_0_15px_rgba(229,9,20,0.3)] shrink-0">
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
                 </svg>
               </div>
-              <div>
+              <div className="min-w-0">
                 <p className="text-[10px] font-mono text-white/40 uppercase tracking-widest">LOCATION</p>
-                <p className="text-sm font-mono font-bold text-white group-hover:text-red-400 transition-colors mt-0.5">
+                <p className="text-xs sm:text-sm font-mono font-bold text-white group-hover:text-red-400 transition-colors mt-0.5 truncate">
                   Cuddalore, Tamil Nadu
                 </p>
               </div>
@@ -207,14 +207,14 @@ const Contact = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-80px' }}
           transition={{ duration: 0.8, ease: 'easeOut' }}
-          className="w-full bg-[#0e0e0e]/95 backdrop-blur-2xl border border-white/10 rounded-3xl p-8 md:p-12 lg:p-14 shadow-2xl relative overflow-hidden group hover:border-red-600/50 transition-all duration-500"
+          className="w-full bg-[#0e0e0e]/95 backdrop-blur-2xl border border-white/10 rounded-2xl sm:rounded-3xl p-5 sm:p-8 md:p-12 lg:p-14 shadow-2xl relative overflow-hidden group hover:border-red-600/50 transition-all duration-500"
         >
           {/* Internal Top Crimson Accent Line */}
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-48 h-[2px] bg-gradient-to-r from-transparent via-red-600 to-transparent"></div>
 
-          <form onSubmit={handleSubmit} className="flex flex-col gap-8 w-full">
+          <form onSubmit={handleSubmit} className="flex flex-col gap-6 sm:gap-8 w-full">
             {/* Form Fields Grid */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 w-full items-stretch">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-6 lg:gap-8 w-full items-stretch">
               {/* Left Column (Inputs) */}
               <div className="lg:col-span-6 flex flex-col justify-between gap-5">
                 <div>
@@ -228,7 +228,7 @@ const Contact = () => {
                     onChange={handleChange}
                     placeholder="Enter your full name"
                     required
-                    className="w-full bg-white/[0.03] border border-white/10 focus:border-red-600 rounded-xl px-4 py-3.5 text-sm focus:outline-none transition-all placeholder-white/25 text-white font-mono focus:ring-1 focus:ring-red-600/50"
+                    className="w-full bg-white/[0.03] border border-white/10 focus:border-red-600 rounded-xl px-4 py-3 sm:py-3.5 text-base sm:text-sm focus:outline-none transition-all placeholder-white/25 text-white font-mono focus:ring-1 focus:ring-red-600/50"
                   />
                 </div>
 
@@ -243,7 +243,7 @@ const Contact = () => {
                     onChange={handleChange}
                     placeholder="name@company.com"
                     required
-                    className="w-full bg-white/[0.03] border border-white/10 focus:border-red-600 rounded-xl px-4 py-3.5 text-sm focus:outline-none transition-all placeholder-white/25 text-white font-mono focus:ring-1 focus:ring-red-600/50"
+                    className="w-full bg-white/[0.03] border border-white/10 focus:border-red-600 rounded-xl px-4 py-3 sm:py-3.5 text-base sm:text-sm focus:outline-none transition-all placeholder-white/25 text-white font-mono focus:ring-1 focus:ring-red-600/50"
                   />
                 </div>
 
@@ -257,7 +257,7 @@ const Contact = () => {
                     value={formData.subject}
                     onChange={handleChange}
                     placeholder="e.g. Full-Stack Development / Hiring Inquiry"
-                    className="w-full bg-white/[0.03] border border-white/10 focus:border-red-600 rounded-xl px-4 py-3.5 text-sm focus:outline-none transition-all placeholder-white/25 text-white font-mono focus:ring-1 focus:ring-red-600/50"
+                    className="w-full bg-white/[0.03] border border-white/10 focus:border-red-600 rounded-xl px-4 py-3 sm:py-3.5 text-base sm:text-sm focus:outline-none transition-all placeholder-white/25 text-white font-mono focus:ring-1 focus:ring-red-600/50"
                   />
                 </div>
               </div>
@@ -273,7 +273,7 @@ const Contact = () => {
                   onChange={handleChange}
                   placeholder="Describe your project, timeline, and architectural requirements..."
                   required
-                  className="w-full flex-1 min-h-[190px] bg-white/[0.03] border border-white/10 focus:border-red-600 rounded-xl p-4 text-sm focus:outline-none transition-all placeholder-white/25 text-white font-mono resize-none leading-relaxed focus:ring-1 focus:ring-red-600/50"
+                  className="w-full flex-1 min-h-[160px] sm:min-h-[190px] bg-white/[0.03] border border-white/10 focus:border-red-600 rounded-xl p-4 text-base sm:text-sm focus:outline-none transition-all placeholder-white/25 text-white font-mono resize-none leading-relaxed focus:ring-1 focus:ring-red-600/50"
                 ></textarea>
               </div>
             </div>

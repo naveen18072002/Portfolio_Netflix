@@ -119,13 +119,13 @@ const Skills = () => {
     <section
       id="skills"
       ref={sectionRef}
-      className="relative w-full min-h-screen bg-[#050505] text-white py-24 md:py-28 px-6 md:px-12 lg:px-16 flex flex-col justify-center select-none overflow-hidden"
+      className="relative w-full min-h-screen bg-[#050505] text-white py-20 md:py-28 px-4 sm:px-6 md:px-12 lg:px-16 flex flex-col justify-center select-none overflow-hidden"
     >
       {/* Background Ambient Radial Glow Lights */}
       <div className="absolute top-1/4 -left-20 w-[600px] h-[600px] bg-red-600/10 rounded-full blur-[170px] pointer-events-none"></div>
       <div className="absolute bottom-10 -right-20 w-[600px] h-[600px] bg-red-900/15 rounded-full blur-[170px] pointer-events-none"></div>
 
-      <div className="relative z-10 w-full space-y-12">
+      <div className="relative z-10 w-full space-y-10 md:space-y-12">
         {/* Section Header with Netflix Metadata */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-white/10 pb-8">
           <div className="flex flex-col items-start space-y-4">
@@ -134,7 +134,7 @@ const Skills = () => {
               <span className="text-red-500 font-bold">SKILLS</span>
             </div>
 
-            <h2 className="text-4xl sm:text-5xl md:text-7xl font-black tracking-tighter text-white leading-[0.95] uppercase">
+            <h2 className="text-3xl sm:text-5xl md:text-7xl font-black tracking-tighter text-white leading-[0.95] uppercase">
               TECHNICAL <br className="hidden sm:inline" />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-rose-500 to-red-700 drop-shadow-[0_0_35px_rgba(229,9,20,0.5)]">
                 SKILLS
@@ -142,14 +142,14 @@ const Skills = () => {
             </h2>
           </div>
 
-          <div className="flex flex-wrap items-center gap-3 text-xs font-mono text-white/60">
-            <span className="px-3 py-1 bg-red-600/10 border border-red-600/30 rounded text-red-400 font-bold">
-              6 CORE DOMAINS
+          <div className="flex flex-wrap items-center gap-2.5 text-xs font-mono text-white/60">
+            <span className="px-3 py-1 bg-red-600/10 border border-red-600/30 rounded text-red-400 font-bold text-[11px] sm:text-xs">
+              5 CORE DOMAINS
             </span>
-            <span className="px-3 py-1 bg-white/5 border border-white/10 rounded text-white/80">
+            <span className="px-3 py-1 bg-white/5 border border-white/10 rounded text-white/80 text-[11px] sm:text-xs">
               ENTERPRISE STACK
             </span>
-            <span className="px-3 py-1 bg-white/5 border border-white/10 rounded text-white/80">
+            <span className="px-3 py-1 bg-white/5 border border-white/10 rounded text-white/80 text-[11px] sm:text-xs">
               VERIFIED
             </span>
           </div>
@@ -161,7 +161,7 @@ const Skills = () => {
             <div
               key={idx}
               ref={addToRefs}
-              className="p-8 rounded-3xl bg-[#0e0e0e]/95 backdrop-blur-2xl border border-white/10 shadow-2xl flex flex-col justify-between relative group hover:border-red-600/60 transition-all duration-500 overflow-hidden"
+              className="p-6 sm:p-8 rounded-3xl bg-[#0e0e0e]/95 backdrop-blur-2xl border border-white/10 shadow-2xl flex flex-col justify-between relative group hover:border-red-600/60 transition-all duration-500 overflow-hidden"
             >
               {/* Interactive Mouse Hover Radial Glow */}
               <div
