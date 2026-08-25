@@ -166,9 +166,9 @@ const Hero = () => {
         className="relative z-20 w-full px-4 sm:px-6 md:px-12 lg:px-16 h-full flex flex-col justify-start lg:justify-between pt-20 sm:pt-24 lg:pt-28 pb-12 my-auto"
       >
         {/* Main Center 3-Column Layout */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 items-center gap-6 lg:gap-8 w-full">
-          {/* Center Column: 3D Holographic Tilt Developer Poster (Top on Mobile) */}
-          <div className="order-1 lg:order-2 lg:col-span-4 flex justify-center perspective-[1200px] mb-2 lg:mb-0">
+        <div className="flex flex-col lg:grid lg:grid-cols-12 items-center gap-6 lg:gap-8 w-full">
+          {/* Profile Card (DOM element #1: Below Text on Mobile, Center Column on Desktop) */}
+          <div className="order-2 lg:order-2 lg:col-span-4 flex justify-center perspective-[1200px] w-full my-2 lg:my-0">
             <div
               ref={cardRef}
               className="relative group transform-gpu transition-transform duration-100 ease-out will-change-transform"
@@ -177,7 +177,7 @@ const Hero = () => {
               <div className="absolute -inset-3 bg-gradient-to-r from-red-600/70 via-rose-600/40 to-purple-600/20 rounded-3xl blur-3xl opacity-90 group-hover:opacity-100 animate-pulse duration-1000"></div>
 
               {/* Poster Card */}
-              <div className="relative w-[200px] sm:w-[260px] md:w-[320px] p-2.5 sm:p-3.5 bg-gradient-to-b from-[#1c1c1c] via-[#141414] to-[#0d0d0d] backdrop-blur-2xl rounded-2xl border border-red-600/40 shadow-[0_40px_80px_rgba(0,0,0,0.95)] overflow-hidden">
+              <div className="relative w-[210px] sm:w-[260px] md:w-[320px] p-2.5 sm:p-3.5 bg-gradient-to-b from-[#1c1c1c] via-[#141414] to-[#0d0d0d] backdrop-blur-2xl rounded-2xl border border-red-600/40 shadow-[0_40px_80px_rgba(0,0,0,0.95)] overflow-hidden">
                 {/* Subtle Dynamic Glare Layer */}
                 <div
                   ref={glareRef}
@@ -185,7 +185,7 @@ const Hero = () => {
                 ></div>
 
                 {/* Inner Image Frame */}
-                <div className="relative w-full h-[250px] sm:h-[320px] md:h-[400px] rounded-xl overflow-hidden bg-gradient-to-b from-neutral-900/90 via-[#181818] to-black flex items-center justify-center">
+                <div className="relative w-full h-[260px] sm:h-[320px] md:h-[400px] rounded-xl overflow-hidden bg-gradient-to-b from-neutral-900/90 via-[#181818] to-black flex items-center justify-center">
                   <img
                     src={pictureImg}
                     alt="Naveenkumar Portrait"
@@ -199,8 +199,8 @@ const Hero = () => {
             </div>
           </div>
 
-          {/* Left Column: Story, Title & Action */}
-          <div className="order-2 lg:order-1 lg:col-span-5 flex flex-col items-center lg:items-start space-y-4 sm:space-y-5 text-center lg:text-left">
+          {/* Story & Info (DOM element #2: Top on Mobile, Left Column on Desktop) */}
+          <div className="order-1 lg:order-1 lg:col-span-5 flex flex-col items-center lg:items-start space-y-4 sm:space-y-5 text-center lg:text-left w-full">
             {/* Badges Row */}
             <div className="hero-anim-item flex flex-wrap items-center justify-center lg:justify-start gap-2.5">
               <span className="px-2.5 py-0.5 bg-red-600 text-white font-black text-[11px] rounded tracking-widest shadow-[0_0_20px_rgba(229,9,20,0.8)]">
@@ -308,7 +308,7 @@ const Hero = () => {
             </div>
           </div>
 
-          {/* Right Column: Bento Specs & Accolades Showcase */}
+          {/* Bento Specs & Accolades Showcase (DOM element #3: Bottom on Mobile, Right Column on Desktop) */}
           <div className="order-3 lg:order-3 hero-anim-item lg:col-span-3 flex flex-col items-center lg:items-end space-y-4 text-center lg:text-right w-full">
             {/* Quick Metrics Bento */}
             <div className="w-full max-w-xs sm:max-w-sm lg:max-w-xs grid grid-cols-2 gap-2.5 sm:gap-3">
