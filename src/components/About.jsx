@@ -163,22 +163,11 @@ const Hero = () => {
       {/* 2. Main Content Layer */}
       <div
         ref={contentRef}
-        className="relative z-20 w-full px-4 sm:px-6 md:px-12 lg:px-16 h-full flex flex-col justify-start lg:justify-between pt-16 sm:pt-20 md:pt-24 pb-8 my-auto"
+        className="relative z-20 w-full px-4 sm:px-6 md:px-12 lg:px-16 h-full flex flex-col justify-start lg:justify-between pt-20 sm:pt-24 lg:pt-28 pb-12 my-auto"
       >
-        {/* Top Netflix Cinematic Badge & Live Status Row */}
-        <div className="hero-anim-item flex flex-wrap items-center justify-between gap-4 w-full mb-4 sm:mb-6">
-          <div className="flex items-center gap-3 text-xs font-mono text-white/70 tracking-wider">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-green-950/60 border border-green-500/40 text-green-400 rounded-full font-bold shadow-[0_0_15px_rgba(34,197,94,0.2)] text-[11px] sm:text-xs">
-              <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span>
-              AVAILABLE FOR HIRE
-            </span>
-
-          </div>
-        </div>
-
         {/* Main Center 3-Column Layout */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 items-center gap-6 sm:gap-8 w-full">
-          {/* Center Column: 3D Holographic Tilt Developer Poster (Moved to top near navbar on mobile) */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 items-center gap-6 lg:gap-8 w-full">
+          {/* Center Column: 3D Holographic Tilt Developer Poster (Top on Mobile) */}
           <div className="order-1 lg:order-2 lg:col-span-4 flex justify-center perspective-[1200px] mb-2 lg:mb-0">
             <div
               ref={cardRef}
@@ -188,7 +177,7 @@ const Hero = () => {
               <div className="absolute -inset-3 bg-gradient-to-r from-red-600/70 via-rose-600/40 to-purple-600/20 rounded-3xl blur-3xl opacity-90 group-hover:opacity-100 animate-pulse duration-1000"></div>
 
               {/* Poster Card */}
-              <div className="relative w-[210px] sm:w-[260px] md:w-[320px] p-2.5 sm:p-3.5 bg-gradient-to-b from-[#1c1c1c] via-[#141414] to-[#0d0d0d] backdrop-blur-2xl rounded-2xl border border-red-600/40 shadow-[0_40px_80px_rgba(0,0,0,0.95)] overflow-hidden">
+              <div className="relative w-[200px] sm:w-[260px] md:w-[320px] p-2.5 sm:p-3.5 bg-gradient-to-b from-[#1c1c1c] via-[#141414] to-[#0d0d0d] backdrop-blur-2xl rounded-2xl border border-red-600/40 shadow-[0_40px_80px_rgba(0,0,0,0.95)] overflow-hidden">
                 {/* Subtle Dynamic Glare Layer */}
                 <div
                   ref={glareRef}
@@ -196,7 +185,7 @@ const Hero = () => {
                 ></div>
 
                 {/* Inner Image Frame */}
-                <div className="relative w-full h-[260px] sm:h-[320px] md:h-[400px] rounded-xl overflow-hidden bg-gradient-to-b from-neutral-900/90 via-[#181818] to-black flex items-center justify-center">
+                <div className="relative w-full h-[250px] sm:h-[320px] md:h-[400px] rounded-xl overflow-hidden bg-gradient-to-b from-neutral-900/90 via-[#181818] to-black flex items-center justify-center">
                   <img
                     src={pictureImg}
                     alt="Naveenkumar Portrait"
@@ -211,19 +200,25 @@ const Hero = () => {
           </div>
 
           {/* Left Column: Story, Title & Action */}
-          <div className="order-2 lg:order-1 lg:col-span-5 flex flex-col items-start space-y-5 text-left">
-            <div className="hero-anim-item flex items-center gap-2.5">
+          <div className="order-2 lg:order-1 lg:col-span-5 flex flex-col items-center lg:items-start space-y-4 sm:space-y-5 text-center lg:text-left">
+            {/* Badges Row */}
+            <div className="hero-anim-item flex flex-wrap items-center justify-center lg:justify-start gap-2.5">
               <span className="px-2.5 py-0.5 bg-red-600 text-white font-black text-[11px] rounded tracking-widest shadow-[0_0_20px_rgba(229,9,20,0.8)]">
                ABOUT ME
               </span>
+              <span className="inline-flex items-center gap-1.5 px-3 py-0.5 bg-green-950/60 border border-green-500/40 text-green-400 rounded-full font-bold shadow-[0_0_15px_rgba(34,197,94,0.2)] text-[11px]">
+                <span className="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse"></span>
+                AVAILABLE FOR HIRE
+              </span>
             </div>
 
+            {/* Name & Typing Header */}
             <div className="hero-anim-item space-y-1 w-full">
-              <h1 className="text-4xl sm:text-5xl md:text-7xl font-black tracking-tighter text-white leading-[0.95] drop-shadow-[0_15px_30px_rgba(0,0,0,0.9)]">
+              <h1 className="text-3xl sm:text-5xl md:text-7xl font-black tracking-tighter text-white leading-[0.95] drop-shadow-[0_15px_30px_rgba(0,0,0,0.9)]">
                 Naveenkumar R
               </h1>
-              <div className="h-10 sm:h-12 flex items-center">
-                <span className="text-lg sm:text-2xl md:text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-rose-500 to-red-600 drop-shadow-[0_0_25px_rgba(220,38,38,0.5)]">
+              <div className="h-9 sm:h-12 flex items-center justify-center lg:justify-start">
+                <span className="text-base sm:text-2xl md:text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-rose-500 to-red-600 drop-shadow-[0_0_25px_rgba(220,38,38,0.5)]">
                   {currentText}
                 </span>
                 <span className="inline-block w-[3px] h-5 sm:h-8 bg-red-500 ml-1.5 animate-pulse rounded-full shadow-[0_0_12px_#ef4444]"></span>
@@ -231,7 +226,7 @@ const Hero = () => {
             </div>
 
             {/* Social Links */}
-            <div className="hero-anim-item flex items-center gap-3 pt-1">
+            <div className="hero-anim-item flex items-center justify-center lg:justify-start gap-3 pt-0.5">
               <a
                 href="https://github.com/naveen18072002"
                 target="_blank"
@@ -269,8 +264,9 @@ const Hero = () => {
                 </svg>
               </a>
             </div>
+
             {/* Quick Tech Pill Tags */}
-            <div className="hero-anim-item flex flex-wrap items-center gap-2 text-xs font-mono">
+            <div className="hero-anim-item flex flex-wrap items-center justify-center lg:justify-start gap-2 text-xs font-mono">
               <span className="px-2.5 py-1 bg-red-500/10 border border-red-500/30 rounded text-red-400 font-semibold text-[11px] sm:text-xs">
                 React & Angular
               </span>
@@ -283,15 +279,15 @@ const Hero = () => {
             </div>
 
             {/* Description Narrative */}
-            <p className="hero-anim-item text-sm md:text-base text-white/80 font-light leading-relaxed max-w-xl drop-shadow">
+            <p className="hero-anim-item text-xs sm:text-sm md:text-base text-white/80 font-light leading-relaxed max-w-xl drop-shadow text-center lg:text-left">
               Aspiring Full-Stack Developer with hands-on experience engineering scalable RESTful microservices with Spring Boot and creating dynamic, high-performance web applications using React and Angular. Dedicated to clean architecture, robust databases, and impactful software craftsmanship.
             </p>
 
             {/* Action Buttons: Netflix Play & Info Styling */}
-            <div className="hero-anim-item flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4 pt-2 w-full sm:w-auto">
+            <div className="hero-anim-item flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4 pt-1 w-full sm:w-auto">
               <a
                 href="#projects"
-                className="px-6 sm:px-8 py-3.5 bg-white text-black font-extrabold text-xs uppercase tracking-widest rounded hover:bg-red-600 hover:text-white transition-all duration-300 shadow-[0_10px_35px_rgba(255,255,255,0.25)] flex items-center justify-center gap-2.5 hover:scale-105 active:scale-95 group"
+                className="px-6 sm:px-8 py-3 bg-white text-black font-extrabold text-xs uppercase tracking-widest rounded hover:bg-red-600 hover:text-white transition-all duration-300 shadow-[0_10px_35px_rgba(255,255,255,0.25)] flex items-center justify-center gap-2.5 hover:scale-105 active:scale-95 group"
               >
                 <svg className="w-4 h-4 fill-current group-hover:scale-110 transition-transform" viewBox="0 0 24 24">
                   <path d="M8 5v14l11-7z" />
@@ -302,7 +298,7 @@ const Hero = () => {
                 href="https://drive.google.com/file/d/1O1Zx_zJOVfq_p60hUzZI5R9Lv_eAhiQc/view?usp=drive_link"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-6 sm:px-8 py-3.5 bg-neutral-900/80 text-white border border-white/20 font-bold text-xs uppercase tracking-widest rounded hover:bg-neutral-800 hover:border-red-500/50 transition-all duration-300 shadow-xl backdrop-blur-md flex items-center justify-center gap-2.5 hover:scale-105 active:scale-95 cursor-pointer group/btn"
+                className="px-6 sm:px-8 py-3 bg-neutral-900/80 text-white border border-white/20 font-bold text-xs uppercase tracking-widest rounded hover:bg-neutral-800 hover:border-red-500/50 transition-all duration-300 shadow-xl backdrop-blur-md flex items-center justify-center gap-2.5 hover:scale-105 active:scale-95 cursor-pointer group/btn"
               >
                 <svg className="w-4 h-4 fill-none stroke-current stroke-2 group-hover/btn:translate-y-0.5 transition-transform" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
@@ -313,24 +309,23 @@ const Hero = () => {
           </div>
 
           {/* Right Column: Bento Specs & Accolades Showcase */}
-          <div className="order-3 lg:order-3 hero-anim-item lg:col-span-3 flex flex-col items-start lg:items-end space-y-4 text-left lg:text-right w-full">
-
+          <div className="order-3 lg:order-3 hero-anim-item lg:col-span-3 flex flex-col items-center lg:items-end space-y-4 text-center lg:text-right w-full">
             {/* Quick Metrics Bento */}
-            <div className="w-full max-w-sm lg:max-w-xs grid grid-cols-2 gap-3">
+            <div className="w-full max-w-xs sm:max-w-sm lg:max-w-xs grid grid-cols-2 gap-2.5 sm:gap-3">
               <div className="p-3 sm:p-3.5 bg-[#0e0e0e]/90 backdrop-blur-2xl border border-white/10 rounded-xl text-center">
-                <div className="text-lg sm:text-xl font-black text-red-500 tracking-tight">3+</div>
+                <div className="text-base sm:text-xl font-black text-red-500 tracking-tight">3+</div>
                 <div className="text-[9px] sm:text-[10px] font-mono uppercase tracking-widest text-white/50">Projects Built</div>
               </div>
               <div className="p-3 sm:p-3.5 bg-[#0e0e0e]/90 backdrop-blur-2xl border border-white/10 rounded-xl text-center">
-                <div className="text-lg sm:text-xl font-black text-red-500 tracking-tight">50+</div>
-                <div className="text-[9px] sm:text-[10px] font-mono uppercase tracking-widest text-white/50">LeetCode Problems Solved</div>
+                <div className="text-base sm:text-xl font-black text-red-500 tracking-tight">50+</div>
+                <div className="text-[9px] sm:text-[10px] font-mono uppercase tracking-widest text-white/50">LeetCode Solved</div>
               </div>
               <div className="p-3 sm:p-3.5 bg-[#0e0e0e]/90 backdrop-blur-2xl border border-white/10 rounded-xl text-center">
-                <div className="text-lg sm:text-xl font-black text-red-500 tracking-tight">5+</div>
+                <div className="text-base sm:text-xl font-black text-red-500 tracking-tight">5+</div>
                 <div className="text-[9px] sm:text-[10px] font-mono uppercase tracking-widest text-white/50">Tech Mastered</div>
               </div>
               <div className="p-3 sm:p-3.5 bg-[#0e0e0e]/90 backdrop-blur-2xl border border-white/10 rounded-xl text-center">
-                <div className="text-lg sm:text-xl font-black text-red-500 tracking-tight">100+</div>
+                <div className="text-base sm:text-xl font-black text-red-500 tracking-tight">100+</div>
                 <div className="text-[9px] sm:text-[10px] font-mono uppercase tracking-widest text-white/50">Coding Hours</div>
               </div>
             </div>
