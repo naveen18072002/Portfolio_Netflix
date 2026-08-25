@@ -163,10 +163,10 @@ const Hero = () => {
       {/* 2. Main Content Layer */}
       <div
         ref={contentRef}
-        className="relative z-20 w-full px-4 sm:px-6 md:px-12 lg:px-16 h-full flex flex-col justify-between pt-24 sm:pt-28 pb-10 my-auto"
+        className="relative z-20 w-full px-4 sm:px-6 md:px-12 lg:px-16 h-full flex flex-col justify-start lg:justify-between pt-16 sm:pt-20 md:pt-24 pb-8 my-auto"
       >
         {/* Top Netflix Cinematic Badge & Live Status Row */}
-        <div className="hero-anim-item flex flex-wrap items-center justify-between gap-4 w-full mb-6">
+        <div className="hero-anim-item flex flex-wrap items-center justify-between gap-4 w-full mb-4 sm:mb-6">
           <div className="flex items-center gap-3 text-xs font-mono text-white/70 tracking-wider">
             <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-green-950/60 border border-green-500/40 text-green-400 rounded-full font-bold shadow-[0_0_15px_rgba(34,197,94,0.2)] text-[11px] sm:text-xs">
               <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span>
@@ -177,9 +177,41 @@ const Hero = () => {
         </div>
 
         {/* Main Center 3-Column Layout */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 items-center gap-8 my-auto w-full">
+        <div className="grid grid-cols-1 lg:grid-cols-12 items-center gap-6 sm:gap-8 w-full">
+          {/* Center Column: 3D Holographic Tilt Developer Poster (Moved to top near navbar on mobile) */}
+          <div className="order-1 lg:order-2 lg:col-span-4 flex justify-center perspective-[1200px] mb-2 lg:mb-0">
+            <div
+              ref={cardRef}
+              className="relative group transform-gpu transition-transform duration-100 ease-out will-change-transform"
+            >
+              {/* Red Neon Back Glow */}
+              <div className="absolute -inset-3 bg-gradient-to-r from-red-600/70 via-rose-600/40 to-purple-600/20 rounded-3xl blur-3xl opacity-90 group-hover:opacity-100 animate-pulse duration-1000"></div>
+
+              {/* Poster Card */}
+              <div className="relative w-[210px] sm:w-[260px] md:w-[320px] p-2.5 sm:p-3.5 bg-gradient-to-b from-[#1c1c1c] via-[#141414] to-[#0d0d0d] backdrop-blur-2xl rounded-2xl border border-red-600/40 shadow-[0_40px_80px_rgba(0,0,0,0.95)] overflow-hidden">
+                {/* Subtle Dynamic Glare Layer */}
+                <div
+                  ref={glareRef}
+                  className="absolute inset-[-50%] w-[200%] h-[200%] bg-gradient-to-tr from-transparent via-white/5 to-transparent pointer-events-none transform-gpu z-40"
+                ></div>
+
+                {/* Inner Image Frame */}
+                <div className="relative w-full h-[260px] sm:h-[320px] md:h-[400px] rounded-xl overflow-hidden bg-gradient-to-b from-neutral-900/90 via-[#181818] to-black flex items-center justify-center">
+                  <img
+                    src={pictureImg}
+                    alt="Naveenkumar Portrait"
+                    className="w-full h-full object-contain sm:object-cover object-top filter drop-shadow-[0_10px_25px_rgba(0,0,0,0.8)] group-hover:scale-[1.03] transition-transform duration-500 will-change-transform"
+                    loading="eager"
+                  />
+                  {/* Subtle Bottom Vignette */}
+                  <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/80 to-transparent pointer-events-none"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
           {/* Left Column: Story, Title & Action */}
-          <div className="lg:col-span-5 flex flex-col items-start space-y-5 text-left">
+          <div className="order-2 lg:order-1 lg:col-span-5 flex flex-col items-start space-y-5 text-left">
             <div className="hero-anim-item flex items-center gap-2.5">
               <span className="px-2.5 py-0.5 bg-red-600 text-white font-black text-[11px] rounded tracking-widest shadow-[0_0_20px_rgba(229,9,20,0.8)]">
                ABOUT ME
@@ -280,40 +312,8 @@ const Hero = () => {
             </div>
           </div>
 
-          {/* Center Column: 3D Holographic Tilt Developer Poster */}
-          <div className="lg:col-span-4 flex justify-center perspective-[1200px] my-4 lg:my-0">
-            <div
-              ref={cardRef}
-              className="relative group transform-gpu transition-transform duration-100 ease-out will-change-transform"
-            >
-              {/* Red Neon Back Glow */}
-              <div className="absolute -inset-3 bg-gradient-to-r from-red-600/70 via-rose-600/40 to-purple-600/20 rounded-3xl blur-3xl opacity-90 group-hover:opacity-100 animate-pulse duration-1000"></div>
-
-              {/* Poster Card */}
-              <div className="relative w-[240px] sm:w-[280px] md:w-[320px] p-3 sm:p-3.5 bg-gradient-to-b from-[#1c1c1c] via-[#141414] to-[#0d0d0d] backdrop-blur-2xl rounded-2xl border border-red-600/40 shadow-[0_40px_80px_rgba(0,0,0,0.95)] overflow-hidden">
-                {/* Subtle Dynamic Glare Layer */}
-                <div
-                  ref={glareRef}
-                  className="absolute inset-[-50%] w-[200%] h-[200%] bg-gradient-to-tr from-transparent via-white/5 to-transparent pointer-events-none transform-gpu z-40"
-                ></div>
-
-                {/* Inner Image Frame */}
-                <div className="relative w-full h-[300px] sm:h-[340px] md:h-[400px] rounded-xl overflow-hidden bg-gradient-to-b from-neutral-900/90 via-[#181818] to-black flex items-center justify-center">
-                  <img
-                    src={pictureImg}
-                    alt="Naveenkumar Portrait"
-                    className="w-full h-full object-contain sm:object-cover object-top filter drop-shadow-[0_10px_25px_rgba(0,0,0,0.8)] group-hover:scale-[1.03] transition-transform duration-500 will-change-transform"
-                    loading="eager"
-                  />
-                  {/* Subtle Bottom Vignette */}
-                  <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/80 to-transparent pointer-events-none"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-
           {/* Right Column: Bento Specs & Accolades Showcase */}
-          <div className="hero-anim-item lg:col-span-3 flex flex-col items-start lg:items-end space-y-4 text-left lg:text-right w-full">
+          <div className="order-3 lg:order-3 hero-anim-item lg:col-span-3 flex flex-col items-start lg:items-end space-y-4 text-left lg:text-right w-full">
 
             {/* Quick Metrics Bento */}
             <div className="w-full max-w-sm lg:max-w-xs grid grid-cols-2 gap-3">

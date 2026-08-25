@@ -141,18 +141,6 @@ const Skills = () => {
               </span>
             </h2>
           </div>
-
-          <div className="flex flex-wrap items-center gap-2.5 text-xs font-mono text-white/60">
-            <span className="px-3 py-1 bg-red-600/10 border border-red-600/30 rounded text-red-400 font-bold text-[11px] sm:text-xs">
-              5 CORE DOMAINS
-            </span>
-            <span className="px-3 py-1 bg-white/5 border border-white/10 rounded text-white/80 text-[11px] sm:text-xs">
-              ENTERPRISE STACK
-            </span>
-            <span className="px-3 py-1 bg-white/5 border border-white/10 rounded text-white/80 text-[11px] sm:text-xs">
-              VERIFIED
-            </span>
-          </div>
         </div>
 
         {/* Normal Responsive Bento Grid Layout */}
