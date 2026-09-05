@@ -167,8 +167,35 @@ const Hero = () => {
       >
         {/* Main Center 3-Column Layout */}
         <div className="flex flex-col lg:grid lg:grid-cols-12 items-center gap-6 lg:gap-8 w-full">
-          {/* Profile Card (DOM element #1: Below Text on Mobile, Center Column on Desktop) */}
-          <div className="order-2 lg:order-2 lg:col-span-4 flex justify-center perspective-[1200px] w-full my-2 lg:my-0">
+          {/* Top Section: Badges + Name + Typing Header (order-1 on mobile, part of left col on desktop) */}
+          <div className="order-1 lg:order-1 lg:col-span-5 flex flex-col items-center lg:items-start space-y-4 sm:space-y-5 text-center lg:text-left w-full">
+            {/* Badges Row */}
+            <div className="hero-anim-item flex flex-wrap items-center justify-center lg:justify-start gap-2.5">
+              <span className="px-2.5 py-0.5 bg-red-600 text-white font-black text-[11px] rounded tracking-widest shadow-[0_0_20px_rgba(229,9,20,0.8)]">
+               ABOUT ME
+              </span>
+              <span className="inline-flex items-center gap-1.5 px-3 py-0.5 bg-green-950/60 border border-green-500/40 text-green-400 rounded-full font-bold shadow-[0_0_15px_rgba(34,197,94,0.2)] text-[11px]">
+                <span className="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse"></span>
+                AVAILABLE FOR HIRE
+              </span>
+            </div>
+
+            {/* Name & Typing Header */}
+            <div className="hero-anim-item space-y-1 w-full">
+              <h1 className="text-3xl sm:text-5xl md:text-7xl font-black tracking-tighter text-white leading-[0.95] drop-shadow-[0_15px_30px_rgba(0,0,0,0.9)]">
+                Naveenkumar R
+              </h1>
+              <div className="h-9 sm:h-12 flex items-center justify-center lg:justify-start">
+                <span className="text-base sm:text-2xl md:text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-rose-500 to-red-600 drop-shadow-[0_0_25px_rgba(220,38,38,0.5)]">
+                  {currentText}
+                </span>
+                <span className="inline-block w-[3px] h-5 sm:h-8 bg-red-500 ml-1.5 animate-pulse rounded-full shadow-[0_0_12px_#ef4444]"></span>
+              </div>
+            </div>
+          </div>
+
+          {/* Profile Card + Social Links (order-2 on mobile: right after name/typing, center column on desktop) */}
+          <div className="order-2 lg:order-2 lg:col-span-4 flex flex-col items-center perspective-[1200px] w-full my-2 lg:my-0 gap-5">
             <div
               ref={cardRef}
               className="relative group transform-gpu transition-transform duration-100 ease-out will-change-transform"
@@ -197,36 +224,9 @@ const Hero = () => {
                 </div>
               </div>
             </div>
-          </div>
-
-          {/* Story & Info (DOM element #2: Top on Mobile, Left Column on Desktop) */}
-          <div className="order-1 lg:order-1 lg:col-span-5 flex flex-col items-center lg:items-start space-y-4 sm:space-y-5 text-center lg:text-left w-full">
-            {/* Badges Row */}
-            <div className="hero-anim-item flex flex-wrap items-center justify-center lg:justify-start gap-2.5">
-              <span className="px-2.5 py-0.5 bg-red-600 text-white font-black text-[11px] rounded tracking-widest shadow-[0_0_20px_rgba(229,9,20,0.8)]">
-               ABOUT ME
-              </span>
-              <span className="inline-flex items-center gap-1.5 px-3 py-0.5 bg-green-950/60 border border-green-500/40 text-green-400 rounded-full font-bold shadow-[0_0_15px_rgba(34,197,94,0.2)] text-[11px]">
-                <span className="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse"></span>
-                AVAILABLE FOR HIRE
-              </span>
-            </div>
-
-            {/* Name & Typing Header */}
-            <div className="hero-anim-item space-y-1 w-full">
-              <h1 className="text-3xl sm:text-5xl md:text-7xl font-black tracking-tighter text-white leading-[0.95] drop-shadow-[0_15px_30px_rgba(0,0,0,0.9)]">
-                Naveenkumar R
-              </h1>
-              <div className="h-9 sm:h-12 flex items-center justify-center lg:justify-start">
-                <span className="text-base sm:text-2xl md:text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-rose-500 to-red-600 drop-shadow-[0_0_25px_rgba(220,38,38,0.5)]">
-                  {currentText}
-                </span>
-                <span className="inline-block w-[3px] h-5 sm:h-8 bg-red-500 ml-1.5 animate-pulse rounded-full shadow-[0_0_12px_#ef4444]"></span>
-              </div>
-            </div>
 
             {/* Social Links */}
-            <div className="hero-anim-item flex items-center justify-center lg:justify-start gap-3 pt-0.5">
+            <div className="hero-anim-item flex items-center justify-center gap-3 pt-0.5">
               <a
                 href="https://github.com/naveen18072002"
                 target="_blank"
@@ -264,6 +264,14 @@ const Hero = () => {
                 </svg>
               </a>
             </div>
+          </div>
+
+          {/* Bottom Section: Tech Pills, Description, Buttons (order-3 on mobile, continues left col on desktop) */}
+          <div className="order-3 lg:order-1 lg:col-span-5 flex flex-col items-center lg:items-start space-y-4 sm:space-y-5 text-center lg:text-left w-full">
+            {/* Description Narrative */}
+            <p className="hero-anim-item text-xs sm:text-sm md:text-base text-white/80 font-light leading-relaxed max-w-xl drop-shadow text-center lg:text-left">
+              Aspiring Full-Stack Developer with hands-on experience engineering scalable RESTful microservices with Spring Boot and creating dynamic, high-performance web applications using React and Angular. Dedicated to clean architecture, robust databases, and impactful software craftsmanship.
+            </p>
 
             {/* Quick Tech Pill Tags */}
             <div className="hero-anim-item flex flex-wrap items-center justify-center lg:justify-start gap-2 text-xs font-mono">
@@ -277,11 +285,6 @@ const Hero = () => {
                 Oracle SQL & MySQL
               </span>
             </div>
-
-            {/* Description Narrative */}
-            <p className="hero-anim-item text-xs sm:text-sm md:text-base text-white/80 font-light leading-relaxed max-w-xl drop-shadow text-center lg:text-left">
-              Aspiring Full-Stack Developer with hands-on experience engineering scalable RESTful microservices with Spring Boot and creating dynamic, high-performance web applications using React and Angular. Dedicated to clean architecture, robust databases, and impactful software craftsmanship.
-            </p>
 
             {/* Action Buttons: Netflix Play & Info Styling */}
             <div className="hero-anim-item flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4 pt-1 w-full sm:w-auto">
@@ -308,8 +311,8 @@ const Hero = () => {
             </div>
           </div>
 
-          {/* Bento Specs & Accolades Showcase (DOM element #3: Bottom on Mobile, Right Column on Desktop) */}
-          <div className="order-3 lg:order-3 hero-anim-item lg:col-span-3 flex flex-col items-center lg:items-end space-y-4 text-center lg:text-right w-full">
+          {/* Bento Specs & Accolades Showcase (order-4 on mobile, right column on desktop) */}
+          <div className="order-4 lg:order-3 hero-anim-item lg:col-span-3 flex flex-col items-center lg:items-end space-y-4 text-center lg:text-right w-full">
             {/* Quick Metrics Bento */}
             <div className="w-full max-w-xs sm:max-w-sm lg:max-w-xs grid grid-cols-2 gap-2.5 sm:gap-3">
               <div className="p-3 sm:p-3.5 bg-[#0e0e0e]/90 backdrop-blur-2xl border border-white/10 rounded-xl text-center">

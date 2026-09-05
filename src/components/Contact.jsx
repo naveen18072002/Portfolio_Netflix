@@ -1,4 +1,4 @@
-import React, { useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 
 const Contact = () => {
@@ -16,6 +16,15 @@ const Contact = () => {
 
   const [status, setStatus] = useState('idle'); // 'idle' | 'loading' | 'success' | 'error'
   const [feedbackMsg, setFeedbackMsg] = useState('');
+  const [showToast, setShowToast] = useState(false);
+  const [toastMessage, setToastMessage] = useState('');
+
+  // Auto-dismiss toast after 4 seconds
+  useEffect(() => {
+    if (!showToast) return;
+    const timer = setTimeout(() => setShowToast(false), 4000);
+    return () => clearTimeout(timer);
+  }, [showToast]);
 
   const { scrollYProgress } = useScroll({
     target: ref,
@@ -48,7 +57,7 @@ const Contact = () => {
     setFeedbackMsg('');
 
     // Web3Forms Access Key
-    const accessKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY || '6aaf3111-f405-4e66-8517-555b6ce8f09e';
+    const accessKey ='6aaf3111-f405-4e66-8517-555b6ce8f09e';
 
     try {
       const response = await fetch('https://api.web3forms.com/submit', {
@@ -72,6 +81,8 @@ const Contact = () => {
       if (result.success) {
         setStatus('success');
         setFeedbackMsg(`Thanks ${formData.firstName}! Your message has been sent successfully.`);
+        setToastMessage(`Thanks ${formData.firstName}! Your message has been sent successfully.`);
+        setShowToast(true);
         setFormData({
           firstName: '',
           lastName: '',
@@ -92,6 +103,7 @@ const Contact = () => {
   };
 
   return (
+    <>
     <section
       ref={ref}
       id="contact"
@@ -352,6 +364,59 @@ const Contact = () => {
         </motion.div>
       </div>
     </section>
+
+      {/* Toast Notification - Fixed top-right */}
+      <div
+        className={`fixed top-6 right-6 z-[9999] max-w-sm w-full transition-all duration-500 ease-out pointer-events-none ${
+          showToast
+            ? 'translate-x-0 opacity-100'
+            : 'translate-x-[120%] opacity-0'
+        }`}
+      >
+        <div className="pointer-events-auto flex items-start gap-3 px-5 py-4 rounded-2xl bg-[#0e0e0e]/95 backdrop-blur-2xl border border-green-500/40 shadow-[0_20px_60px_rgba(0,0,0,0.8),0_0_20px_rgba(34,197,94,0.15)]">
+          {/* Success Icon */}
+          <div className="w-9 h-9 rounded-xl bg-green-500/15 border border-green-500/30 flex items-center justify-center shrink-0 mt-0.5">
+            <svg className="w-5 h-5 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M5 13l4 4L19 7" />
+            </svg>
+          </div>
+          {/* Message */}
+          <div className="flex-1 min-w-0">
+            <p className="text-[10px] font-mono uppercase tracking-widest text-green-400/80 mb-0.5">Message Sent</p>
+            <p className="text-sm font-medium text-white/90 leading-snug">{toastMessage}</p>
+          </div>
+          {/* Close Button */}
+          <button
+            onClick={() => setShowToast(false)}
+            className="pointer-events-auto p-1 rounded-lg text-white/40 hover:text-white hover:bg-white/10 transition-colors shrink-0 cursor-pointer"
+            aria-label="Dismiss notification"
+          >
+            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+        {/* Auto-dismiss progress bar */}
+        {showToast && (
+          <div className="mt-1 mx-4 h-[2px] rounded-full bg-white/10 overflow-hidden">
+            <div
+              className="h-full bg-gradient-to-r from-green-500 to-green-400 rounded-full"
+              style={{
+                animation: 'toast-progress 4s linear forwards',
+              }}
+            />
+          </div>
+        )}
+      </div>
+
+      {/* Toast progress bar animation */}
+      <style>{`
+        @keyframes toast-progress {
+          from { width: 100%; }
+          to { width: 0%; }
+        }
+      `}</style>
+    </>
   );
 };
 
