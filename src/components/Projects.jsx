@@ -6,8 +6,8 @@ gsap.registerPlugin(ScrollTrigger);
 
 const projectsData = [
   {
-    title: 'Restaurant',
-    category: 'Full-Stack Web Application',
+    title: 'Restaurant Management System',
+    category: 'FullStack Web Application',
     description:
       'My Restaurant is a full-stack web application that allows users to browse a menu, place orders, and manage their dining experience. It features a responsive design, user authentication, and an admin panel for managing menu items and orders.',
     tags: ['React', 'Spring Boot', 'MySQL', 'Tailwind CSS', 'REST APIs'],
@@ -15,8 +15,8 @@ const projectsData = [
     live: 'https://naveen-restaurant.liveserver.workers.dev',
   },
   {
-    title: 'HRMS',
-    category: 'Full-Stack Web Application',
+    title: 'HR Management System',
+    category: 'FullStack Web Application',
     description:
       'My HRMS is a full-stack web application that allows users to manage human resources, including employee information, payroll, and attendance tracking. It features a responsive design, user authentication, and an admin panel for managing HR-related tasks.',
     tags: ['Angular', 'Spring Boot', 'MySQL', 'Tailwind CSS', 'REST APIs'],

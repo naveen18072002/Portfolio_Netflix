@@ -14,13 +14,13 @@ const Hero = () => {
   const [typingSpeed, setTypingSpeed] = useState(90);
 
   const developerRoles = [
-    'Full-Stack Developer',
+    'FullStack Developer',
     'Web Developer',
     'Freelancer',
   ];
 
   const marqueeRoles = [
-    'FULL-STACK DEVELOPER',
+    'FULLSTACK DEVELOPER',
     'WEB DEVELOPER',
     'FREELANCER',
   ];
@@ -270,7 +270,7 @@ const Hero = () => {
           <div className="order-3 lg:order-1 lg:col-span-5 flex flex-col items-center lg:items-start space-y-4 sm:space-y-5 text-center lg:text-left w-full">
             {/* Description Narrative */}
             <p className="hero-anim-item text-xs sm:text-sm md:text-base text-white/80 font-light leading-relaxed max-w-xl drop-shadow text-center lg:text-left">
-              Aspiring Full-Stack Developer with hands-on experience engineering scalable RESTful microservices with Spring Boot and creating dynamic, high-performance web applications using React and Angular. Dedicated to clean architecture, robust databases, and impactful software craftsmanship.
+              Aspiring Full-Stack Developer with hands-on experience engineering scalable RESTful API's with Spring Boot and creating dynamic, high-performance web applications using React and Angular. Dedicated to clean architecture, robust databases, and impactful software craftsmanship.
             </p>
 
             {/* Quick Tech Pill Tags */}
@@ -298,7 +298,7 @@ const Hero = () => {
                 View Projects
               </a>
               <a
-                href="https://drive.google.com/file/d/1O1Zx_zJOVfq_p60hUzZI5R9Lv_eAhiQc/view?usp=drive_link"
+                href="https://drive.google.com/file/d/1iWv6RMIYppItsyecPNAme0lOLWV4ixwB/view?usp=drive_link"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-6 sm:px-8 py-3 bg-neutral-900/80 text-white border border-white/20 font-bold text-xs uppercase tracking-widest rounded hover:bg-neutral-800 hover:border-red-500/50 transition-all duration-300 shadow-xl backdrop-blur-md flex items-center justify-center gap-2.5 hover:scale-105 active:scale-95 cursor-pointer group/btn"
@@ -306,7 +306,7 @@ const Hero = () => {
                 <svg className="w-4 h-4 fill-none stroke-current stroke-2 group-hover/btn:translate-y-0.5 transition-transform" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
                 </svg>
-                Download Resume
+                View & Download Resume
               </a>
             </div>
           </div>

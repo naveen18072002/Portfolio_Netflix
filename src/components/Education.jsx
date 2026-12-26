@@ -72,7 +72,7 @@ const Education = () => {
     },
     {
       degree: 'Secondary Education',
-      institution: 'Kannan Matriculation School',
+      institution: 'Kannan Matriculation High School',
       duration: '2009 - 2019',
       percentage: 'Percentage - 90.6%',
       status: 'Completed',

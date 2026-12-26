@@ -7,9 +7,9 @@ gsap.registerPlugin(ScrollTrigger);
 const experienceData = [
   {
     number: "01",
-    role: "Fullstack Developer Trainee",
-    company: "Vsolve Tech Global Solutions, Chennai ",
-    period: "April - July 2026",
+    role: "Junior Software Developer",
+    company: "Vsolvetech Global Solutions LLP, Chennai ",
+    period: "January - July 2026",
     location: "Chennai",
     status: "COMPLETED",
     tag: "EXPERIENCE",
@@ -22,7 +22,7 @@ const experienceData = [
   },
   {
     number: "02",
-    role: "Fullstack Web Developer Intern",
+    role: "Fullstack Developer Intern",
     company: "Qspiders, Chennai",
     period: "June - December 2026",
     status: "COMPLETED",
